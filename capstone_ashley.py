@@ -8,7 +8,7 @@ Business Questions:
 2. Do Corporate customers spend more per transaction than Consumers, and is it because they buy more items or more expensive items?
 3. Which months have the highest sales revenue, and how do they compare to the average monthly revenue? 
 
-AI Disclosure: I used ChatGPT for guidance with Python and pandas syntax, data cleaning, debugging, code organization, and help with refining business questions.
+AI Disclosure: I used ChatGPT for coding guidance, debugging, reviewing and organizing my analysis, reviewing my report for grammar and clarity, and assistance with GitHub.
 
 """
 
