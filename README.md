@@ -9,4 +9,4 @@ Video Link: Coming soon
 4. Run `python3 capstone_ashley.py` in the terminal.
 
 ## AI Disclosure
-I used ChatGPT for guidance with Python and pandas syntax, data cleaning, debugging, code organization, and help with refining business questions.
+I used ChatGPT for coding guidance, debugging, reviewing and organizing my analysis, reviewing my report for grammar and clarity, and assistance with GitHub.
